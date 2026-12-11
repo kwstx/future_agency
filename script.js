@@ -56,3 +56,12 @@ document.getElementById('svcNext').addEventListener('click', () => {
 document.getElementById('svcPrev').addEventListener('click', () => {
   svcTrack.scrollBy({ left: -svcStep(), behavior: 'smooth' });
 });
+
+// FAQ accordion
+document.querySelectorAll('.faq-trigger').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+    btn.nextElementSibling.hidden = expanded;
+  });
+});
