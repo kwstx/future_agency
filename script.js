@@ -65,3 +65,7 @@ document.querySelectorAll('.faq-trigger').forEach((btn) => {
     btn.nextElementSibling.hidden = expanded;
   });
 });
+
+// CTA "Get started" opens the consultation modal
+document.getElementById('ctaStart').addEventListener('click', openModal);
+document.getElementById('footerConsult').addEventListener('click', openModal);
